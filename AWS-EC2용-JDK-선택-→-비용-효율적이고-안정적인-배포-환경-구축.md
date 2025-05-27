@@ -56,7 +56,7 @@ AWS EC2에 올릴 Java 프로젝트에서 어떤 JDK(Oracle JDK, OpenJDK, Amazon
 - 오픈소스화 이후 OpenJDK가 표준 구현체로 자리잡음  
 - AWS, Azul 등 다양한 벤더가 OpenJDK 기반 배포판 제공
 
-## 아키텍쳐
+## JDK 표준
 - JDK는 Java SE 표준을 따름  
 - OpenJDK, Corretto, Temurin 등은 모두 표준 기반  
 - Corretto는 AWS에서 관리, OpenJDK는 커뮤니티 주도
