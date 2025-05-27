@@ -25,15 +25,12 @@ AWS EC2에 올릴 Java 프로젝트에서 어떤 JDK(Oracle JDK, OpenJDK, Amazon
 - 로컬 개발 환경과 서버 환경의 JDK 버전/종류 일치 여부도 중요
 
 **SOLUTION**  
-`해결방법` | 대표적인 JDK(Oracle JDK, OpenJDK, Amazon Corretto, Temurin 등)와 각 버전(LTS/비LTS)의 특징, 장단점, 적절한 유즈케이스 비교  
-`대안` |  
-- Amazon Corretto: AWS에서 공식 지원, 무료, LTS, AWS 최적화  
-- OpenJDK: 오픈소스, 무료, 표준 Java, 다양한 벤더에서 제공  
-
-`해당 해결방법 선택이유 + 프로젝트 특징` |    
-- 개인 프로젝트, 비용 부담 없음, AWS EC2에서 운영  
-- AWS와의 최적화, 장기 지원, 무료라는 점에서 Amazon Corretto LTS(17/21)
+`결론` | Amazon Corretto aarch64 17 LTS 선택   
+`해당 방법 선택이유` |    
+- Amazon Corretto vs OpenJDK
+- AWS와의 최적화(AWS EC2에서 서버 운영 예정), 장기 지원, 무료라는 점에서 Amazon Corretto LTS(17) 선택
 - 단, OpenJDK도 표준 준수, 버전만 맞추면 로컬/서버 모두 문제 없음
+- cf) aarch64 <- 현재 로컬 환경, M2 ARM 칩(64비트/ARMv8-A 이상) 사용중인것 반영
 
 **LEARNED**  
 - JDK 표준을 따른다면, 같은 버전에서 벤더가 달라도 호환성 문제 없음  
