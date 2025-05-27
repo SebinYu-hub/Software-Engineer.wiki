@@ -7,9 +7,8 @@
   - [주의사항](#주의사항)
 - [[개념학습] 상업적 지원(Commercial Support)](#개념학습-상업적-지원commercial-support)
   - [히스토리](#히스토리-1)
-  - [JDK 종류](#jdk-종류)
-  - [장단점](#장단점)
-  - [각각 어떤 프로젝트 특징에서 사용?](#각각-어떤-프로젝트-특징에서-사용?)
+  - [비용](#비용)
+  - [어떤 프로젝트에서 사용?](#어떤-프로젝트에서-사용)
   - [주의사항](#주의사항-1)
 
 # **🎯 Problem-Solving 🎯**
@@ -49,8 +48,7 @@ AWS EC2에 올릴 Java 프로젝트에서 어떤 JDK(Oracle JDK, OpenJDK, Amazon
 - 로컬 개발 환경: Apple M2 칩(64비트 ARM(aarch64))
 
 
-
-<br><br>
+<br><br><br><br>
 
 # **[개념학습] JDK 종류 및 선택 기준**
 ## 히스토리
@@ -81,6 +79,7 @@ AWS EC2에 올릴 Java 프로젝트에서 어떤 JDK(Oracle JDK, OpenJDK, Amazon
 - 상업적 지원 필요시 벤더 선택 신중  
 - AWS EC2에서는 Corretto가 설치/관리 편리
 
+<br><br><br><br>
 
 # **[개념학습] 상업적 지원(Commercial Support)**
 
@@ -92,7 +91,7 @@ AWS EC2에 올릴 Java 프로젝트에서 어떤 JDK(Oracle JDK, OpenJDK, Amazon
 - 상업적 지원은 단순 소프트웨어 배포가 아니라,  
   **보안 패치, 버그 수정, 기술 지원, 장기 지원(LTS), 컨설팅, 법적 보호** 등 다양한 서비스로 구성
 
-## JDK 종류
+## 비용
 - **상업적 지원 JDK**
   - **Oracle JDK**: 서버 1대당 월 $25 | [Oracle 공식 가격표](https://www.oracle.com/java/technologies/downloads/java-se-subscription-pricelist.html)
   - **Azul Zulu**: 서버 1대당 월 $25 | [Azul 공식 가격표](https://www.azul.com/products/pricing/)
@@ -103,11 +102,7 @@ AWS EC2에 올릴 Java 프로젝트에서 어떤 JDK(Oracle JDK, OpenJDK, Amazon
     - [Amazon Corretto 공식 사이트](https://aws.amazon.com/corretto/)  
     - [Eclipse Temurin 공식 사이트](https://adoptium.net/)
 
-- **장단점**
-  - 상업적 지원: 신속한 대응, 안정성, 법적 보호, 장기 지원 / 비용 발생
-  - 비상업적 지원: 무료, 오픈소스, 유연성 / 장애·보안 이슈 시 직접 해결 필요
-
-- **각각 어떤 프로젝트 특징에서 사용?**
+## 어떤 프로젝트에서 사용?
   - 상업적 지원: 기업, 공공기관, 미션 크리티컬 서비스, 법적 책임이 중요한 환경
   - 비상업적 지원: 개인, 스타트업, 비영리, 실험적/연구 프로젝트
 
