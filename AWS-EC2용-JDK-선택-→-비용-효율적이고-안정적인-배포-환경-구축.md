@@ -1,4 +1,5 @@
 - [🎯 Problem-Solving 🎯](#🎯-problem-solving-🎯)
+  - [AWS EC2 환경, Java 런타임(JDK) 선택](#AWS-EC2-환경-Java-런타임JDK-선택)
 - [[구현]](#구현)
 - [[개념학습] JDK 종류 및 선택 기준](#개념학습-jdk-종류-및-선택-기준)
   - [히스토리](#히스토리)
