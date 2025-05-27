@@ -18,7 +18,7 @@
 
 **SITUATION**  
 `기술적 목표` | AWS EC2에 배포할 개인 프로젝트의 Java 런타임(JDK) 선택  
-`비즈니스적 목표` | 비용 효율적이고, 안정적이며, 장기적으로 유지보수 가능한 환경 구축
+`고려사항` | 장기적 유지보수성, 안정성, 비용 효율성
 
 **PROBLEM**  
 AWS EC2에 올릴 Java 프로젝트에서 어떤 JDK(Oracle JDK, OpenJDK, Amazon Corretto 등)를 선택해야 할지 고민  
