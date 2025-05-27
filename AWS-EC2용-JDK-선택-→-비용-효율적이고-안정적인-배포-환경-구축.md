@@ -3,12 +3,12 @@
 - [[개념학습] JDK 종류 및 선택 기준](#개념학습-jdk-종류-및-선택-기준)
   - [히스토리](#히스토리)
   - [JDK 표준](#JDK-표준)
-  - [대안](#대안)
+  - [프로젝트에 맞는 JDK 선택](#프로젝트에-맞는-JDK-선택)
   - [주의사항](#주의사항)
 - [[개념학습] 상업적 지원(Commercial Support)](#개념학습-상업적-지원commercial-support)
   - [히스토리](#히스토리-1)
   - [비용](#비용)
-  - [어떤 프로젝트에서 사용?](#어떤-프로젝트에서-사용)
+  - [어떤 프로젝트에서 사용?](#어떤-프로젝트에서-사용-1)
   - [주의사항](#주의사항-1)
 
 # **🎯 Problem-Solving 🎯**
@@ -57,19 +57,18 @@ AWS EC2에 올릴 Java 프로젝트에서 어떤 JDK(Oracle JDK, OpenJDK, Amazon
 - AWS, Azul 등 다양한 벤더가 OpenJDK 기반 배포판 제공
 
 ## JDK 표준
-- JDK는 Java SE 표준을 따름  
-- OpenJDK, Corretto, Temurin 등은 모두 표준 기반  
-- Corretto는 AWS에서 관리, OpenJDK는 커뮤니티 주도
+| JDK 종류 | 표준 준수 | 지원/관리 주체 | 라이선스/비용 | 특징 및 장점 |
+|--------------------|-----------|---------------------|-------------------|-------------------------------------|
+| Oracle JDK | O | Oracle(오라클) | 유료(11버전~) | 상업적 지원, 기업용, 안정성 |
+| Azul Zulu | O | Azul Systems | 무료/유료(상업지원)| 상업적 지원 옵션, 다양한 플랫폼 지원 |
+| OpenJDK | O | 커뮤니티/여러 벤더 | 무료, 오픈소스 | 표준 구현, 다양한 벤더, 유연성 |
+| Amazon Corretto| O | AWS(아마존) | 무료 | AWS 최적화, LTS, 빠른 보안 패치 |
+| Temurin | O | Adoptium 커뮤니티 | 무료 | 커뮤니티 주도, 다양한 OS 지원 |
 
-## 대안
-- **Oracle JDK**: 상업적 지원, 유료(11버전 이후)
-- **OpenJDK**: 무료, 오픈소스, 다양한 벤더
-- **Amazon Corretto**: AWS 최적화, 무료, LTS, 빠른 보안 패치
-- **Temurin**: 커뮤니티 주도, 무료, 다양한 OS 지원
 
-- **각각 어떤 프로젝트 특징에서 사용?**  
+## 프로젝트에 맞는 JDK 선택
   - 기업/상업: Oracle JDK, Corretto, Zulu  
-  - 오픈소스/개인: OpenJDK, Temurin  
+  - 오픈소스/개인: Corretto, OpenJDK, Temurin  
   - AWS 환경: Corretto  
   - 다양한 OS/플랫폼: Temurin
 
