@@ -9,7 +9,7 @@
   - [히스토리](#히스토리-1)
   - [JDK 종류](#jdk-종류)
   - [장단점](#장단점)
-  - [각각 어떤 프로젝트 특징에서 사용?](#각각-어떤-프로젝트-특징에서-사용)
+  - [각각 어떤 프로젝트 특징에서 사용?](#각각-어떤-프로젝트-특징에서-사용?)
   - [주의사항](#주의사항-1)
 
 # **🎯 Problem-Solving 🎯**
@@ -44,9 +44,11 @@ AWS EC2에 올릴 Java 프로젝트에서 어떤 JDK(Oracle JDK, OpenJDK, Amazon
 <br><br>
 
 # **[구현]**
-- 로컬 개발 환경: OpenJDK 17/21 LTS 설치  
-- EC2 서버 환경: Amazon Corretto 17/21 LTS 또는 OpenJDK 17/21 LTS 설치  
-- 배포 시 JDK 버전만 일치시키면 됨
+- 로컬/EC2 개발 환경: Amazon Corretto 17 LTS 설치  
+  - 배포 환경 JDK 버전 일치 필수
+- 로컬 개발 환경: Apple M2 칩(64비트 ARM(aarch64))
+
+
 
 <br><br>
 
