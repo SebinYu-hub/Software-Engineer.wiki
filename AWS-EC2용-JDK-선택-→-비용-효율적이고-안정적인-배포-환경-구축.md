@@ -27,11 +27,11 @@ AWS EC2에 올릴 Java 프로젝트에서 어떤 JDK(Oracle JDK, OpenJDK, Amazon
 
 **SOLUTION**  
 `결론` | Amazon Corretto aarch64 17 LTS 선택   
-`해당 방법 선택이유` |    
-- Amazon Corretto vs OpenJDK
+`선택이유` |    
+- Amazon Corretto vs OpenJDK 사이에서 고민
 - AWS와의 최적화(AWS EC2에서 서버 운영 예정), 장기 지원, 무료라는 점에서 Amazon Corretto LTS(17) 선택
 - 단, OpenJDK도 표준 준수, 버전만 맞추면 로컬/서버 모두 문제 없음
-- cf) aarch64 <- 현재 로컬 환경, M2 ARM 칩(64비트/ARMv8-A 이상) 사용중인것 반영
+- cf) aarch64 <- 현재 로컬 환경, M2 ARM 칩(64비트/ARMv8-A 이상) 반영
 
 **LEARNED**  
 - JDK 표준을 따른다면, 같은 버전에서 벤더가 달라도 호환성 문제 없음  
